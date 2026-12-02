@@ -1,132 +1,80 @@
-# Awesome-AI-Observability-Copilot
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Observability Copilot Banner" width="100%" />
+</p>
 
-# Awesome AI Observability Copilot [![Awesome](https://awesome.re)](https://awesome.re)
+# 🤖 Awesome AI Observability Copilot
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-AI-Observability-Copilot/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-AI-Observability-Copilot?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+> **Top AI Observability Copilots, AIOps Agents, SRE Assistants & LLM Telemetry Tools** 🌟 Star this repo if you find it useful! 🌟
 
-Top AI Observability Copilot (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source AI observability copilots, AIOps incident investigation & root-cause analysis (RCA) agents, natural-language PromQL/LogQL/TraceQL query assistants, Kubernetes AI troubleshooting & SRE copilots, LLM & AI telemetry platforms, and commercial SaaS AI observability assistants.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [AIOps Incident Investigation, Root-Cause Analysis (RCA) & SRE Copilots](#aiops-incident-investigation-root-cause-analysis-rca--sre-copilots)
-
-  - [Kubernetes & Cloud-Native AI Troubleshooting Assistants](#kubernetes--cloud-native-ai-troubleshooting-assistants)
-
-  - [Open-Source Observability Platforms with AI & Natural-Language Querying](#open-source-observability-platforms-with-ai--natural-language-querying)
-
-  - [AI-Assisted Log Analysis, Anomaly Detection & Alert Correlation](#ai-assisted-log-analysis-anomaly-detection--alert-correlation)
-
-  - [LLM & AI Agent Observability Copilots (OpenTelemetry / Tracing)](#llm--ai-agent-observability-copilots-opentelemetry--tracing)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
+A curated, SEO-friendly directory of the best **open-source AI observability copilots**, **AIOps incident investigation & root-cause analysis (RCA) agents**, **natural-language PromQL/LogQL/TraceQL query assistants**, **Kubernetes AI troubleshooting & SRE copilots**, **LLM & AI agent telemetry platforms (OpenTelemetry)**, and **commercial SaaS AI observability platforms** with transparent pricing and company scale.
 
 ---
 
+## 📑 Contents
 
-
-## Open-Source Software
-
-
-
-### AIOps Incident Investigation, Root-Cause Analysis (RCA) & SRE Copilots
-
-
-
-* [HolmesGPT (Robusta)](https://holmesgpt.dev) - Open-source AI agent for alert investigation and root-cause analysis that connects to Prometheus, Kubernetes, Loki, and GitHub to diagnose incidents automatically. ([Source Code](https://github.com))
-
-* [Keep](https://keephq.dev) - Open-source AIOps and alert management platform featuring AI-driven alert correlation, deduplication, noise reduction, and automated incident workflows. ([Source Code](https://github.com))
-
-* [OpsMate](https://github.com) - Open-source SRE AI assistant and workflow engine empowering engineers to troubleshoot infrastructure, run diagnostics, and automate runbooks via natural language.
-
-* [IncidentFox](https://github.com) - Open-source AI SRE agent designed to triage production alerts, correlate metrics/logs/deployments, and draft incident postmortems.
-
-* [RCAgent](https://github.com) - Open-source tool-augmented LLM autonomous agent framework from Alibaba engineered for cloud root-cause analysis and log diagnostics.
-
-
-
-### Kubernetes & Cloud-Native AI Troubleshooting Assistants
-
-
-
-* [K8sGPT](https://k8sgpt.ai) - CNCF open-source tool for scanning Kubernetes clusters, diagnosing pod/node/network issues, and triaging errors in plain English using local or cloud LLMs. ([Source Code](https://github.com))
-
-* [kubectl-ai (Google Cloud Platform)](https://github.com) - Open-source AI-powered Kubernetes assistant translating natural-language intent into `kubectl` commands, manifest fixes, and cluster diagnostics.
-
-* [Botkube](https://botkube.io) - Open-source collaborative troubleshooting and monitoring assistant for Kubernetes integrated with Slack, Microsoft Teams, Discord, and AI diagnostics. ([Source Code](https://github.com))
-
-* [Kopylot](https://github.com) - Open-source AI assistant for Kubernetes built to audit deployments, diagnose failing workloads, and explain cluster state.
-
-* [k9s with AI Plugins](https://k9scli.io) - Terminal-based Kubernetes UI frequently extended with local Ollama/LLM plugins for instant pod log explanation and manifest troubleshooting. ([Source Code](https://github.com))
-
-
-
-### Open-Source Observability Platforms with AI & Natural-Language Querying
-
-
-
-* [Grafana (with Grafana LLM App)](https://grafana.com) - Industry-standard open-source observability console featuring the open-source `grafana-llm-app` plugin for AI-assisted PromQL/LogQL generation, panel summaries, and incident insights. ([Source Code](https://github.com))
-
-* [SigNoz](https://signoz.io) - Open-source APM, logs, and distributed tracing platform built on OpenTelemetry and ClickHouse for full-stack troubleshooting (open-source Datadog/New Relic alternative). ([Source Code](https://github.com))
-
-* [OpenSearch & OpenSearch Assistant](https://opensearch.org) - Open-source search, log analytics, and observability suite featuring natural-language PPL/SQL query generation and anomaly detection dashboards. ([Source Code](https://github.com))
-
-* [Uptrace](https://uptrace.dev) - Open-source OpenTelemetry APM tool offering distributed tracing, metrics, logs, and SQL-like query exploration across microservices. ([Source Code](https://github.com))
-
-* [HyperDX](https://hyperdx.io) - Open-source developer-friendly observability platform built on ClickHouse and OpenTelemetry unifying session replays, logs, metrics, and traces. ([Source Code](https://github.com))
-
-* [Sentry (Self-Hosted)](https://sentry.io) - Open-source application monitoring and error-tracking platform offering stack-trace diagnostics, performance profiling, and issue grouping. ([Source Code](https://github.com))
-
-
-
-### AI-Assisted Log Analysis, Anomaly Detection & Alert Correlation
-
-
-
-* [Drain3 (IBM)](https://github.com) - Open-source online log template mining and streaming log parser used in AIOps pipelines to cluster millions of raw logs into structured events.
-
-* [LogAI (Salesforce)](https://github.com) - Open-source library for log analytics and intelligence supporting deep-learning log anomaly detection, clustering, and summarization.
-
-* [Netdata](https://netdata.cloud) - Real-time, high-resolution infrastructure monitoring engine featuring built-in unsupervised machine learning anomaly detection across every collected metric. ([Source Code](https://github.com))
-
-* [VictoriaLogs & VictoriaMetrics](https://victoriametrics.com) - High-performance, cost-efficient open-source time-series and log databases with fast LogsQL querying ideal for AI copilot backends. ([Source Code](https://github.com))
-
-
-
-### LLM & AI Agent Observability Copilots (OpenTelemetry / Tracing)
-
-
-
-* [Arize Phoenix](https://arize.com) - Open-source AI observability and evaluation platform built on OpenTelemetry for debugging LLM traces, RAG retrieval, and agent trajectories. ([Source Code](https://github.com))
-
-* [Langfuse](https://langfuse.com) - Open-source LLM engineering and observability platform providing nested trace inspection, prompt management, token cost tracking, and automated evals. ([Source Code](https://github.com))
-
-* [OpenLIT](https://openlit.io) - OpenTelemetry-native AI observability stack capturing LLM traces, vector DB spans, token costs, and GPU health metrics. ([Source Code](https://github.com))
-
-* [Traceloop OpenLLMetry](https://traceloop.com) - Open-source OpenTelemetry instrumentation suite giving instant end-to-end observability into LLM frameworks and vector databases. ([Source Code](https://github.com))
-
-
+- [🔓 Open-Source Software](#-open-source-software)
+  - [🕵️ AIOps Incident Investigation, Root-Cause Analysis (RCA) & SRE Copilots](#️-aiops-incident-investigation-root-cause-analysis-rca--sre-copilots)
+  - [☸️ Kubernetes & Cloud-Native AI Troubleshooting Assistants](#️-kubernetes--cloud-native-ai-troubleshooting-assistants)
+  - [📊 Open-Source Observability Platforms with AI & Natural-Language Querying](#-open-source-observability-platforms-with-ai--natural-language-querying)
+  - [🪵 AI-Assisted Log Analysis, Anomaly Detection & Alert Correlation](#-ai-assisted-log-analysis-anomaly-detection--alert-correlation)
+  - [🧠 LLM & AI Agent Observability Copilots (OpenTelemetry / Tracing)](#-llm--ai-agent-observability-copilots-opentelemetry--tracing)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+  - [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [⭐ Star History](#-star-history)
+- [🤝 Contributing](#-contributing)
+- [💖 Support](#-support)
+- [📄 License](#-license)
 
 ---
 
+## 🔓 Open-Source Software
 
+### 🕵️ AIOps Incident Investigation, Root-Cause Analysis (RCA) & SRE Copilots
 
-## SaaS / Hosted Platforms
+* **[Keep](https://github.com/keephq/keep)** [![GitHub Repo stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers) — Open-source AIOps and alert management platform featuring AI-driven alert correlation, deduplication, noise reduction, and automated incident workflows.
+* **[HolmesGPT (Robusta)](https://github.com/robusta-dev/holmesgpt)** [![GitHub Repo stars](https://img.shields.io/github/stars/robusta-dev/holmesgpt?style=social&color=white)](https://github.com/robusta-dev/holmesgpt/stargazers) — Open-source AI agent for alert investigation and root-cause analysis that connects to Prometheus, Kubernetes, Loki, and GitHub to diagnose incidents automatically.
+* **[OpsMate](https://github.com/opsmate-ai/opsmate)** [![GitHub Repo stars](https://img.shields.io/github/stars/opsmate-ai/opsmate?style=social&color=white)](https://github.com/opsmate-ai/opsmate/stargazers) — Open-source SRE AI assistant and workflow engine empowering engineers to troubleshoot infrastructure, run diagnostics, and automate runbooks via natural language.
+
+### ☸️ Kubernetes & Cloud-Native AI Troubleshooting Assistants
+
+* **[K8sGPT](https://github.com/k8sgpt-ai/k8sgpt)** [![GitHub Repo stars](https://img.shields.io/github/stars/k8sgpt-ai/k8sgpt?style=social&color=white)](https://github.com/k8sgpt-ai/k8sgpt/stargazers) — CNCF-aligned tool for scanning Kubernetes clusters, diagnosing issues, and triaging them in simple English using SRE-tuned AI analyzers.
+
+### 📊 Open-Source Observability Platforms with AI & Natural-Language Querying
+
+* **[Grafana](https://github.com/grafana/grafana)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) — Open-source observability and data visualization platform supporting Prometheus, Loki, Tempo, and AI-assisted dashboarding.
+* **[Sentry (Self-Hosted)](https://github.com/getsentry/sentry)** [![GitHub Repo stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers) — Open-source application monitoring and error-tracking platform offering stack-trace diagnostics, performance profiling, and issue grouping.
+* **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub Repo stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers) — Open-source OpenTelemetry-native APM, logs, metrics, and traces platform built on ClickHouse as a self-hosted alternative to Datadog.
+* **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub Repo stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers) — Open-source developer-friendly observability platform built on ClickHouse and OpenTelemetry unifying session replays, logs, metrics, and traces.
+
+### 🪵 AI-Assisted Log Analysis, Anomaly Detection & Alert Correlation
+
+* **[Netdata](https://github.com/netdata/netdata)** [![GitHub Repo stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers) — Real-time, high-resolution infrastructure monitoring engine featuring built-in unsupervised machine learning anomaly detection across every collected metric.
+* **[VictoriaMetrics & VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub Repo stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers) — High-performance, cost-efficient open-source time-series and log databases with fast LogsQL querying ideal for AI copilot backends.
+* **[Drain3 (IBM)](https://github.com/logpai/drain3)** [![GitHub Repo stars](https://img.shields.io/github/stars/logpai/drain3?style=social&color=white)](https://github.com/logpai/drain3/stargazers) — Open-source online log template mining and streaming log parser used in AIOps pipelines to cluster millions of raw logs into structured events.
+
+### 🧠 LLM & AI Agent Observability Copilots (OpenTelemetry / Tracing)
+
+* **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers) — Open-source LLM engineering and observability platform providing nested trace inspection, prompt management, token cost tracking, and automated evals.
+* **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** [![GitHub Repo stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers) — Open-source AI observability and evaluation platform built on OpenTelemetry for debugging LLM traces, RAG retrieval, and agent trajectories.
+* **[Traceloop OpenLLMetry](https://github.com/traceloop/openllmetry)** [![GitHub Repo stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social&color=white)](https://github.com/traceloop/openllmetry/stargazers) — Open-source OpenTelemetry instrumentation suite giving instant end-to-end observability into LLM frameworks and vector databases.
+* **[Helicone](https://github.com/helicone/helicone)** [![GitHub Repo stars](https://img.shields.io/github/stars/helicone/helicone?style=social&color=white)](https://github.com/helicone/helicone/stargazers) — Open-source LLM observability gateway for logging, caching, rate-limiting, and monitoring AI applications.
+* **[OpenLIT](https://github.com/openlit/openlit)** [![GitHub Repo stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers) — OpenTelemetry-native AI observability stack capturing LLM traces, vector DB spans, token costs, and GPU health metrics.
+* **[Weights & Biases Weave](https://github.com/wandb/weave)** [![GitHub Repo stars](https://img.shields.io/github/stars/wandb/weave?style=social&color=white)](https://github.com/wandb/weave/stargazers) — Lightweight toolkit for tracking, evaluating, and debugging LLM and AI agent workflows.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+### 📈 Sector Overview & Market Dynamics
+
+The global AI observability and AIOps market is estimated at **$2.5B–$4.0B+ in 2025–2026** (within the broader ~$25B+ cloud observability & APM market) and is projected to grow at **20%+ CAGR**. The sector is **moderately fragmented**: hyperscalers and public incumbents (Microsoft, Datadog, Cisco/Splunk, Dynatrace) hold strong enterprise distribution, while specialized AI-native and OpenTelemetry-first platforms (Grafana Labs, Sentry, Coralogix, Honeycomb) compete aggressively on developer experience, cost efficiency, and LLM/agent telemetry.
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -142,3 +90,36 @@ A curated list of the best open-source AI observability copilots, AIOps incident
 | [Coralogix Olly](https://coralogix.com) | Full-stack observability AI assistant delivering real-time log/trace insights, natural-language DataPrime queries, and automated incident summaries. | $0.42/GB logs, $0.16/GB traces, $0.05/GB metrics (via $1.50/CXU) | 14-day full-stack free trial, no credit card required (no permanent free tier) | $1.6B valuation (~$150M–$200M ARR) |
 | [PagerDuty Advance](https://pagerduty.com) | Generative AI assistant for incident management that surfaces diagnostic context, drafts stakeholder status updates, and automates postmortems in Slack and Teams. | $21/user/mo (Professional, billed annually; Advance add-on ~$415+/mo) | Free forever: up to 5 users, 1 on-call schedule, 1 escalation policy, 100 SMS/phone notifications/mo, 3-mo retention | ~$1.1B–$1.2B market cap (~$493M–$500M ARR) |
 | [Honeycomb Query Assistant](https://honeycomb.io) | Natural-language observability copilot translating plain-English debugging questions into structured high-cardinality Honeycomb queries and heatmaps. | $150/mo (Pro tier, 50M events/mo) | Free forever: 20M events/mo, 100M metrics data points/mo, 2,000 EPS rate limit, 2 triggers | $480M valuation (~$11M–$44M est. ARR) |
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Observability-Copilot&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Observability-Copilot&type=date&legend=top-left)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new open-source AI observability copilots, AIOps tools, or SaaS platforms.
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Observability Copilot**! 🙏
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your SRE, DevOps, and AI engineering teams
+
+<a href="https://github.com/sponsors/ishandutta2007">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" />
+</a>
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
