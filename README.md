@@ -128,28 +128,17 @@ A curated list of the best open-source AI observability copilots, AIOps incident
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Dynatrace Davis CoPilot](https://dynatrace.com) - Generative AI observability assistant combined with causal Davis AI to explain anomalies, generate DQL queries, create workflows, and guide incident remediation.
-
-* [Datadog Bits AI](https://datadoghq.com) - Autonomous AI observability copilot embedded across Datadog that investigates alerts, summarizes incidents, generates queries, and proposes code fixes.
-
-* [New Relic AI](https://newrelic.com) - Generative AI observability assistant integrated into New Relic One providing plain-English NRQL querying, guided root-cause analysis, and error explanations.
-
-* [Grafana Assistant (Grafana Cloud)](https://grafana.comproducts/cloud/) - Context-aware AI copilot in Grafana Cloud helping engineers author PromQL/LogQL queries, build dashboards, and investigate alerts.
-
-* [Honeycomb Query Assistant](https://honeycomb.io) - Natural-language observability copilot translating plain-English debugging questions into structured high-cardinality Honeycomb queries and heatmaps.
-
-* [Splunk AI Assistant](https://splunk.com) - Generative AI companion for Splunk Cloud and Enterprise that writes, explains, and optimizes SPL queries from natural language.
-
-* [PagerDuty Advance](https://pagerduty.com) - Generative AI assistant for incident management that surfaces diagnostic context, drafts stakeholder status updates, and automates postmortems in Slack and Teams.
-
-* [Sentry AI (Autofix & Seer)](https://sentry.io) - AI-powered debugging agent inside Sentry that analyzes stack traces, traces root causes across repositories, and generates pull-request fixes.
-
-* [GitHub Copilot (for Azure / Observability Extensions)](https://github.com) - AI developer assistant bridging application code, CI/CD logs, and live production telemetry to diagnose runtime exceptions.
-
-* [Microsoft Copilot for Azure & Security](https://microsoft.com) - Cloud operations AI copilot helping SREs and admins query Azure Monitor logs (KQL), troubleshoot AKS clusters, and optimize infrastructure.
-
-* [Chronosphere Lens / AI](https://chronosphere.io) - Cloud-native observability platform leveraging AI-assisted root-cause isolation and telemetry optimization for high-scale microservice environments.
-
-* [Coralogix Olly](https://coralogix.com) - Full-stack observability AI assistant delivering real-time log/trace insights, natural-language DataPrime queries, and automated incident summaries.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Copilot for Azure & Security](https://microsoft.com) | Cloud operations AI copilot helping SREs and admins query Azure Monitor logs (KQL), troubleshoot AKS clusters, and optimize infrastructure. | $0/mo add-on in Azure Portal (requires active Azure subscription; underlying Azure Monitor resources billed separately) | Azure Free Account: $200 credit for 30 days + 12 months of popular free services | ~$3.5T market cap (~$346.4B TTM revenue) |
+| [GitHub Copilot (for Azure / Observability Extensions)](https://github.com) | AI developer assistant bridging application code, CI/CD logs, and live production telemetry to diagnose runtime exceptions. | $10/mo (Pro) or $19/user/mo (Business) | Free forever: 2,000 code completions/mo + limited chat & agent access | ~$3.5T parent market cap (Microsoft; ~$1B+ Copilot ARR) |
+| [Datadog Bits AI](https://datadoghq.com) | Autonomous AI observability copilot embedded across Datadog that investigates alerts, summarizes incidents, generates queries, and proposes code fixes. | $15/host/mo (Infrastructure Pro, billed annually) | Free forever: up to 5 Basic hosts, 1-day metric retention; 14-day full-platform free trial | ~$55B–$65B market cap (~$4.3B TTM revenue) |
+| [Splunk AI Assistant](https://splunk.com) | Generative AI companion for Splunk Cloud and Enterprise that writes, explains, and optimizes SPL queries from natural language. | ~$150/GB/day list price (Ingest) or Workload SVC packs (starting in thousands/mo) | 14–15 day Splunk Cloud free trial capped at 5 GB/day (self-hosted Splunk Free: 500 MB/day) | $28B acquisition by Cisco (~$4.2B ARR) |
+| [Dynatrace Davis CoPilot](https://dynatrace.com) | Generative AI observability assistant combined with causal Davis AI to explain anomalies, generate DQL queries, create workflows, and guide incident remediation. | $7/mo per host (Foundation) or $29/mo per host (Infrastructure); $58/mo per 8 GiB host (Full-Stack) | 15-day free trial with unlimited seats (no permanent free tier) | ~$13B–$13.6B market cap (~$2.18B TTM revenue) |
+| [New Relic AI](https://newrelic.com) | Generative AI observability assistant integrated into New Relic One providing plain-English NRQL querying, guided root-cause analysis, and error explanations. | $0.40/GB beyond free tier (Core users ~$49/mo; Pro full-platform seats ~$349/user/mo) | Free forever: 100 GB/mo data ingest, 1 Full Platform User, unlimited Basic Users | $6.5B PE acquisition (~$900M+ ARR) |
+| [Grafana Assistant (Grafana Cloud)](https://grafana.com/products/cloud/) | Context-aware AI copilot in Grafana Cloud helping engineers author PromQL/LogQL queries, build dashboards, and investigate alerts. | $19/mo + usage (Pro tier) | Free forever: 10,000 Prometheus metric series, 50 GB logs, 50 GB traces, 14-day retention, 3 users | $6B valuation (~$400M+ ARR) |
+| [Chronosphere Lens / AI](https://chronosphere.io) | Cloud-native observability platform leveraging AI-assisted root-cause isolation and telemetry optimization for high-scale microservice environments. | Enterprise annual commitment (typically high 5- to 6-figures/yr via AWS Marketplace / sales) | 2–3 week guided enterprise POC/pilot (no self-serve free tier) | $3.4B acquisition by Palo Alto Networks (~$160M ARR) |
+| [Sentry AI (Autofix & Seer)](https://sentry.io) | AI-powered debugging agent inside Sentry that analyzes stack traces, traces root causes across repositories, and generates pull-request fixes. | $26/mo (Team tier, billed annually) | Free forever (Developer): 1 user, 5,000 errors/mo, 10,000 transactions, 50 replays/mo, 30-day retention | ~$3B valuation (~$100M–$130M ARR) |
+| [Coralogix Olly](https://coralogix.com) | Full-stack observability AI assistant delivering real-time log/trace insights, natural-language DataPrime queries, and automated incident summaries. | $0.42/GB logs, $0.16/GB traces, $0.05/GB metrics (via $1.50/CXU) | 14-day full-stack free trial, no credit card required (no permanent free tier) | $1.6B valuation (~$150M–$200M ARR) |
+| [PagerDuty Advance](https://pagerduty.com) | Generative AI assistant for incident management that surfaces diagnostic context, drafts stakeholder status updates, and automates postmortems in Slack and Teams. | $21/user/mo (Professional, billed annually; Advance add-on ~$415+/mo) | Free forever: up to 5 users, 1 on-call schedule, 1 escalation policy, 100 SMS/phone notifications/mo, 3-mo retention | ~$1.1B–$1.2B market cap (~$493M–$500M ARR) |
+| [Honeycomb Query Assistant](https://honeycomb.io) | Natural-language observability copilot translating plain-English debugging questions into structured high-cardinality Honeycomb queries and heatmaps. | $150/mo (Pro tier, 50M events/mo) | Free forever: 20M events/mo, 100M metrics data points/mo, 2,000 EPS rate limit, 2 triggers | $480M valuation (~$11M–$44M est. ARR) |
